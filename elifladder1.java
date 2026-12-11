@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class elifladder1 {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        try (Scanner sc = new Scanner(System.in)) {
         System.out.println("Enter the unit:");
         int unit = sc.nextInt();
         double bill;
@@ -18,6 +18,6 @@ public class elifladder1 {
             bill = unit*5;
             System.out.println(" bill:" + bill);
         }
-
+        }
     }
 }

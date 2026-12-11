@@ -23,6 +23,7 @@ public class practice8 {
         } else {
             System.out.println("No discount available");
         }
+        sc.close();
     }
 }
  

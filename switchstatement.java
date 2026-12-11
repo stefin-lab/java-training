@@ -4,6 +4,7 @@ public class switchstatement {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the month number:");
         int month = sc.nextInt();
+        sc.close();
         switch(month){
             case 1:
                 System.out.println("January");
