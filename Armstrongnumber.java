@@ -27,5 +27,6 @@ if (sum == original) {
 } else {
     System.out.println("Not an Armstrong number");
 }
+       scanner.close();
     }
 }

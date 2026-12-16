@@ -23,7 +23,7 @@ public class matrixsubtraction {
         }
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
-                C[i][j] = A[i][j] - B[i][j];
+                C[i][j] = A[i][j] + B[i][j];
             }
         }
         System.out.println("subtract result:");
