@@ -30,5 +30,7 @@ public class duplicatecharactersin1darray {
                 System.out.println(characters[i] + " : " + count + " times");
             }
         }
+
+        scanner.close();
     }
 }
