@@ -1,5 +1,4 @@
 
-
 class Student {
 
     void calculateTotal(int a, int b) {
@@ -18,9 +17,12 @@ class Student {
 
 public class exam {
 
+    /**
+     * @param args
+     */
     public static void main(String[] args) {
 
-        Student s = new Student();
+        final Student s = new Student();
 
         s.calculateTotal(80, 90);
 

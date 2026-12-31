@@ -1,6 +1,6 @@
 public class exception {
     public static void main(String[] args) {
-        int[] number = {10, 20, 30};
+        int[] number = { 10, 20, 30 };
         try {
             int result = number[3];
             System.out.println(result);
